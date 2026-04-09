@@ -6,9 +6,9 @@
 
 ## About
 
-The **Quantum Computing Student Association at USC (QCSA at USC)** is the premier quantum computing and quantum technology student organization at the University of Southern California. QCSA at USC was established with direct lineage from **QCSA UCLA**, building on the same mission of making quantum science accessible and empowering the next generation of students across the UC and CSU systems — and now at a major private research university.
+The **Quantum Computing Student Association at USC (QCSA at USC)** is the premier quantum computing and quantum technology student organization at the University of Southern California. QCSA at USC was established with direct lineage from **QCSA UCLA**, building on the same mission of making quantum science accessible and empowering the next generation of students across the UC and CSU systems and now at a major private research university.
 
-We bring together undergraduate and graduate students passionate about all areas of quantum information science — from quantum computing and quantum algorithms to quantum sensing, quantum networking, and quantum hardware. Our home is the **USC Viterbi School of Engineering**, which hosts world-class research in quantum information science and engineering.
+We bring together undergraduate and graduate students passionate about all areas of quantum information science from quantum computing and quantum algorithms to quantum sensing, quantum networking, and quantum hardware. Our home is the **USC Viterbi School of Engineering**, which hosts world-class research in quantum information science and engineering.
 
 > *"We want to empower the next generation of students through hands-on learning, collaboration, and prepare them to lead in the field of quantum computing."*
 
@@ -76,8 +76,6 @@ QCSA at USC traces its roots to **QCSA UCLA**, the Quantum Computing Student Ass
 
 ## Connect
 
-- **Instagram:** [@qcsausc](https://www.instagram.com/)
-- **LinkedIn:** [QCSA at USC](https://www.linkedin.com/)
 - **USC Viterbi School of Engineering:** [viterbischool.usc.edu](https://viterbischool.usc.edu)
 
 ---
